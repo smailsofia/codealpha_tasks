@@ -4,7 +4,7 @@
 Prevent duplicate and invalid data from entering a cloud database by validating every new entry against the existing data.
 
 ## Dataset
-[Amazon Sales Dataset](LIEN-KAGGLE-ICI) (Kaggle): product ratings and reviews. Each product is identified by its `product_id`. A `product_id` that appears more than once is treated as redundant data.
+[Amazon Sales Dataset](ADRESSE-KAGGLE) (Kaggle): product ratings and reviews. Each product is identified by its `product_id`. A `product_id` that appears more than once is treated as redundant data.
 
 The dataset file (`amazon.csv`) is not included in this repository. Download it from the link above and place it in this folder to run the test.
 
