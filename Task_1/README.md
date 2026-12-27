@@ -87,7 +87,7 @@ One row has a corrupted rating (`"|"` instead of a number). The system classifie
 114 rows repeat a `product_id` that was already stored. Each one is rejected as `redundant`, with the id of the original record (for example `duplicate of record 74`).
 
 ## Screenshots
-![Test output](screenshots/test_output.png)
+![Test output](test_output.png)
 
 ## Author
 Sofia Smail
